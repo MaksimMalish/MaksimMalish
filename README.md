@@ -47,47 +47,84 @@
 
 ## 🚀 Featured Projects
 
-### 📊 Exploratory Data Analysis
-End-to-end analysis of a real-world tabular dataset: data cleaning, outlier detection, feature generation, statistical hypothesis testing, and scaling.
+Academic machine learning labs from the [Ml](https://github.com/MaksimMalish/Ml) repository. Each folder contains code, a report, task materials and theory.
 
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy`
+### 🐍 Python Basics
+Core Python practice through standalone tasks: loops, strings and collections, functions, exception handling, and OOP with inheritance and static/class methods.
+
+`Python` `OOP` `Jupyter Notebook`
+
+[→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab01_python_basics)
+
+### 📊 Exploratory Data Analysis
+End-to-end EDA of Austin Animal Center Intakes: duplicate and missing-value handling, age parsing, IQR / z-score and log-scale outlier detection, feature generation, categorical encoding and scaling. Includes group-aware train/test splitting and statistical hypothesis testing (chi-square, Cramer's V, Mann–Whitney, Pearson).
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy` `Scikit-learn`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab02_EDA)
 
-### 🎯 Binary Classification
-Comparative study of logistic regression, SVM and decision trees for binary classification, with feature selection and hyperparameter tuning.
+### 📉 Gradient Descent
+Linear regression from the normal equation to batch and stochastic gradient descent: learning-rate experiments, convergence analysis and computational cost comparison, plus L1/L2 regularization validated against sklearn Ridge and Lasso.
 
-`Python` `Pandas` `Scikit-learn` `GridSearchCV`
+`Python` `NumPy` `Pandas` `Matplotlib` `Scikit-learn`
+
+[→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab03_GDA)
+
+### 🎯 Binary Classification
+Breast Cancer Wisconsin classification: outlier capping using train-set IQR, correlation-based feature selection and leakage-free standardization. Compares logistic regression (custom gradient descent and sklearn), SVM with kernel selection and pruned CART; evaluated with cross-validation, ROC curves and recall-oriented threshold analysis.
+
+`Python` `Pandas` `Scikit-learn` `GridSearchCV` `ROC-AUC`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab04_classification)
 
-### 🌲 Ensemble Methods
-Random Forest for classification and Gradient Boosting for regression, with hyperparameter search and feature importance analysis.
+### 🌳 Decision Trees
+From-scratch CART implementation: Gini impurity, information gain, stopping criteria (`min_samples_leaf`, `max_depth`), recursive tree building and prediction traversal. Results compared with `sklearn.tree.DecisionTreeClassifier`, including an overfitting study.
 
-`Python` `Scikit-learn` `Random Forest` `Gradient Boosting`
+`Python` `NumPy` `Scikit-learn` `Matplotlib`
+
+[→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab05_DT)
+
+### 🌲 Ensemble Methods
+Random Forest for classification and Gradient Boosting for regression: tuning the number of trees, depth, learning rate and subsampling with GridSearchCV, feature importance analysis and train–test generalization diagnostics.
+
+`Python` `Pandas` `Scikit-learn` `Random Forest` `Gradient Boosting`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab06_ensemble)
 
 ### 🧩 Dimensionality Reduction & Clustering
-Unsupervised data analysis with PCA and t-SNE projections, followed by comparison of K-Means, agglomerative clustering and DBSCAN.
+Unsupervised analysis of the Wine dataset: standardization, PCA and t-SNE projections, choosing the number of clusters with the elbow method, silhouette score and Davies–Bouldin index; comparison of K-Means, Ward agglomerative clustering and DBSCAN.
 
 `Python` `Scikit-learn` `PCA` `t-SNE` `K-Means` `DBSCAN`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab07_DR)
 
-### 🖼 Convolutional Neural Networks
-CNN-based image classification with experiments on architecture and regularization, plus a comparison of Adam, AdamW and AMSGrad optimizers.
+### 🖼 Convolutional Neural Networks & Optimizers
+CNN image classification on CIFAR-10 with learning-curve, confusion-matrix and filter visualization. Controlled experiments with BatchNorm, deeper/wider blocks, Dropout, learning rate and batch size; plus from-scratch Adam, AdamW and AMSGrad validated against built-in Keras optimizers on identical mini-batches.
 
-`Python` `TensorFlow` `Keras` `CNN` `NumPy`
+`Python` `TensorFlow` `Keras` `CNN` `NumPy` `Scikit-learn`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab08_CNN)
 
 ### ✨ Generative Adversarial Networks
-DCGAN for image generation with a custom training loop, comparison of training objectives, and evaluation with Fréchet Inception Distance.
+DCGAN for image generation with a custom `GradientTape` training loop supporting BCE, LSGAN and WGAN-GP with gradient penalty. Quality evaluated with Fréchet Inception Distance (InceptionV3 features); one-factor-at-a-time experiments on losses, activations, filter counts, normalization and hyperparameters.
 
-`Python` `TensorFlow` `Keras` `DCGAN` `FID`
+`Python` `TensorFlow` `Keras` `DCGAN` `FID` `SciPy`
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab09_GAN)
+
+### 📁 Repository Structure
+
+| Folder | Topic |
+| --- | --- |
+| [lab01_python_basics](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab01_python_basics) | Basics of Python |
+| [lab02_EDA](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab02_EDA) | Exploratory Data Analysis |
+| [lab03_GDA](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab03_GDA) | Gradient Descent |
+| [lab04_classification](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab04_classification) | Classification |
+| [lab05_DT](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab05_DT) | Decision Trees |
+| [lab06_ensemble](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab06_ensemble) | Ensemble Methods |
+| [lab07_DR](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab07_DR) | Dimensionality Reduction & Clustering |
+| [lab08_CNN](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab08_CNN) | Convolutional Neural Networks |
+| [lab09_GAN](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab09_GAN) | Generative Adversarial Networks |
 
 ---
 

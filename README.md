@@ -14,9 +14,9 @@
 
 ## 🤖 About Me
 
-**Machine Learning Engineer** focused on **Python · Scikit-learn · TensorFlow / Keras**.
+**Machine Learning Engineer** working with **Python · Scikit-learn · TensorFlow / Keras**.
 
-21-year-old 4th-year Software Engineering student at **BSUIR**. Hands-on background across supervised, unsupervised and deep learning, covering the full workflow from data preparation and feature engineering to model tuning and evaluation. Committed to clean, reproducible code and continuous learning, open to internships and entry-level ML / Data Science opportunities.
+Software Engineering student at **BSUIR**. Hands-on background across supervised, unsupervised and deep learning, covering the full workflow from data preparation and feature engineering to model tuning and evaluation. Committed to clean, reproducible code and continuous learning, open to internships and entry-level ML / Data Science opportunities.
 
 ---
 
@@ -115,8 +115,9 @@ DCGAN for image generation with a custom `GradientTape` training loop supporting
 
 ## 🌐 Languages
 
-- **English** — Upper-Intermediate (B2)
+- **English** — A2
 - **Russian** — Native
+- **Polish** — A1
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Maksim Malishevskiy
 
-### Machine Learning Engineer · Python · Scikit-learn · TensorFlow / Keras
+### Machine Learning Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxim-malisheuski-1a83b4458/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/massmal1sh)
@@ -112,21 +112,6 @@ DCGAN for image generation with a custom `GradientTape` training loop supporting
 
 [→ View on GitHub](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab09_GAN)
 
-### 📁 Repository Structure
-
-| Folder | Topic |
-| --- | --- |
-| [lab01_python_basics](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab01_python_basics) | Basics of Python |
-| [lab02_EDA](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab02_EDA) | Exploratory Data Analysis |
-| [lab03_GDA](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab03_GDA) | Gradient Descent |
-| [lab04_classification](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab04_classification) | Classification |
-| [lab05_DT](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab05_DT) | Decision Trees |
-| [lab06_ensemble](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab06_ensemble) | Ensemble Methods |
-| [lab07_DR](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab07_DR) | Dimensionality Reduction & Clustering |
-| [lab08_CNN](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab08_CNN) | Convolutional Neural Networks |
-| [lab09_GAN](https://github.com/MaksimMalish/Ml/tree/main/Ml/lab09_GAN) | Generative Adversarial Networks |
-
----
 
 ## 🌐 Languages
 
